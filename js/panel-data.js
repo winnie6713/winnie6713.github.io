@@ -1,7 +1,7 @@
 // ===== 数据面板：由 scripts/fetch_data.py 自动生成，请勿手改 =====
 // 要改抓取哪些标的，编辑 scripts/tickers.json
 window.PANEL = {
-  "updated": "2026-12-03 21:15",
+  "updated": "2026-12-04 10:51",
   "note": "数据来自雅虎财经，每日自动更新，仅供学习参考",
   "sectors": [
     {
@@ -15,10 +15,10 @@ window.PANEL = {
               "name": "标普500 ETF",
               "code": "SPY",
               "market": "美股",
-              "pos52": 73.5,
+              "pos52": 73.4,
               "drawdown": -5.1,
               "m1": -2.0,
-              "m3": -4.1
+              "m3": -4.2
             },
             {
               "name": "纳指100 ETF",
@@ -191,10 +191,10 @@ window.PANEL = {
               "name": "台积电",
               "code": "TSM",
               "market": "美股",
-              "pos52": 47.8,
-              "drawdown": -22.7,
-              "m1": -7.2,
-              "m3": -9.7
+              "pos52": 48.0,
+              "drawdown": -22.6,
+              "m1": -7.1,
+              "m3": -9.6
             },
             {
               "name": "英特尔",
@@ -220,10 +220,10 @@ window.PANEL = {
               "name": "SK海力士",
               "code": "000660.KS",
               "market": "韩国",
-              "pos52": 32.9,
-              "drawdown": -54.9,
-              "m1": -5.9,
-              "m3": -21.4
+              "pos52": 31.3,
+              "drawdown": -56.2,
+              "m1": 1.0,
+              "m3": -20.8
             },
             {
               "name": "美光科技",
@@ -238,29 +238,29 @@ window.PANEL = {
               "name": "三星电子",
               "code": "005930",
               "market": "韩国",
-              "pos52": 37.3,
-              "drawdown": -45.1,
-              "m1": -10.9,
-              "m3": -23.5
+              "pos52": 34.6,
+              "drawdown": -47.0,
+              "m1": -6.3,
+              "m3": -23.3
             },
             {
               "name": "南方两倍做多海力士",
               "code": "07709",
               "market": "港股",
-              "pos52": 3.6,
-              "drawdown": -90.8,
-              "m1": -21.8,
-              "m3": -50.1
+              "pos52": 3.1,
+              "drawdown": -91.3,
+              "m1": -10.2,
+              "m3": -54.1
             },
             {
               "name": "Roundhill Memory ETF",
               "code": "DRAM",
               "market": "美股",
               "star": true,
-              "pos52": 31.5,
-              "drawdown": -45.0,
-              "m1": -6.7,
-              "m3": -20.6
+              "pos52": 31.7,
+              "drawdown": -44.8,
+              "m1": -6.4,
+              "m3": -20.4
             }
           ]
         },
@@ -271,10 +271,10 @@ window.PANEL = {
               "name": "铠侠",
               "code": "285A",
               "market": "日股",
-              "pos52": 20.3,
-              "drawdown": -73.3,
-              "m1": -28.4,
-              "m3": -44.8
+              "pos52": 20.6,
+              "drawdown": -73.1,
+              "m1": -9.2,
+              "m3": -41.4
             },
             {
               "name": "铠侠 ADR",
@@ -326,10 +326,10 @@ window.PANEL = {
               "name": "江波龙",
               "code": "301308",
               "market": "A股",
-              "pos52": 8.2,
-              "drawdown": -68.9,
-              "m1": 11.2,
-              "m3": -41.8
+              "pos52": 5.3,
+              "drawdown": -71.1,
+              "m1": -7.4,
+              "m3": -45.2
             }
           ]
         }
@@ -348,8 +348,8 @@ window.PANEL = {
               "market": "美股",
               "pos52": 39.0,
               "drawdown": -36.7,
-              "m1": 30.2,
-              "m3": 2.2
+              "m1": 30.1,
+              "m3": 2.1
             },
             {
               "name": "Lumentum",
@@ -365,7 +365,7 @@ window.PANEL = {
               "code": "FN",
               "market": "美股",
               "pos52": 16.4,
-              "drawdown": -51.6,
+              "drawdown": -51.7,
               "m1": -0.7,
               "m3": -8.6
             },
@@ -375,7 +375,7 @@ window.PANEL = {
               "market": "美股",
               "pos52": 22.6,
               "drawdown": -53.2,
-              "m1": -2.3,
+              "m1": -2.2,
               "m3": -7.6
             }
           ]
@@ -387,28 +387,28 @@ window.PANEL = {
               "name": "中际旭创",
               "code": "300308",
               "market": "A股",
-              "pos52": 10.3,
-              "drawdown": -64.2,
-              "m1": 3.0,
-              "m3": -42.8
+              "pos52": 4.8,
+              "drawdown": -68.1,
+              "m1": -10.8,
+              "m3": -48.3
             },
             {
               "name": "新易盛",
               "code": "300502",
               "market": "A股",
-              "pos52": 14.1,
-              "drawdown": -63.6,
-              "m1": 28.0,
-              "m3": -45.7
+              "pos52": 8.5,
+              "drawdown": -67.8,
+              "m1": 5.9,
+              "m3": -51.1
             },
             {
               "name": "天孚通信",
               "code": "300394",
               "market": "A股",
-              "pos52": 21.3,
-              "drawdown": -56.0,
-              "m1": 26.0,
-              "m3": -41.6
+              "pos52": 15.1,
+              "drawdown": -60.4,
+              "m1": 8.3,
+              "m3": -46.6
             }
           ]
         }
