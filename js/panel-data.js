@@ -1,7 +1,7 @@
 // ===== 数据面板：由 scripts/fetch_data.py 自动生成，请勿手改 =====
 // 要改抓取哪些标的，编辑 scripts/tickers.json
 window.PANEL = {
-  "updated": "2026-12-11 11:14",
+  "updated": "2026-12-12 11:34",
   "note": "数据来自雅虎财经，每日自动更新，仅供学习参考",
   "sectors": [
     {
@@ -15,36 +15,36 @@ window.PANEL = {
               "name": "标普500 ETF",
               "code": "SPY",
               "market": "美股",
-              "pos52": 49.7,
-              "drawdown": -9.7,
-              "m1": -6.2,
-              "m3": -7.7
+              "pos52": 50.9,
+              "drawdown": -9.5,
+              "m1": -7.2,
+              "m3": -7.1
             },
             {
               "name": "纳指100 ETF",
               "code": "QQQ",
               "market": "美股",
-              "pos52": 37.3,
-              "drawdown": -16.7,
-              "m1": -6.2,
-              "m3": -11.4
+              "pos52": 41.2,
+              "drawdown": -15.7,
+              "m1": -7.2,
+              "m3": -9.6
             },
             {
               "name": "道指 ETF",
               "code": "DIA",
               "market": "美股",
-              "pos52": 47.4,
-              "drawdown": -9.0,
-              "m1": -5.7,
+              "pos52": 45.9,
+              "drawdown": -9.3,
+              "m1": -6.4,
               "m3": -6.2
             },
             {
               "name": "罗素2000 ETF",
               "code": "IWM",
               "market": "美股",
-              "pos52": 39.0,
-              "drawdown": -13.2,
-              "m1": -5.9,
+              "pos52": 37.7,
+              "drawdown": -13.5,
+              "m1": -7.0,
               "m3": -8.3
             }
           ]
@@ -56,19 +56,19 @@ window.PANEL = {
               "name": "半导体 ETF",
               "code": "SMH",
               "market": "美股",
-              "pos52": 22.8,
-              "drawdown": -38.2,
-              "m1": -14.5,
-              "m3": -27.3
+              "pos52": 26.9,
+              "drawdown": -36.2,
+              "m1": -15.8,
+              "m3": -21.1
             },
             {
               "name": "科技 ETF",
               "code": "XLK",
               "market": "美股",
-              "pos52": 36.1,
-              "drawdown": -23.7,
-              "m1": -8.7,
-              "m3": -17.7
+              "pos52": 38.6,
+              "drawdown": -22.7,
+              "m1": -10.5,
+              "m3": -15.2
             }
           ]
         }
@@ -85,64 +85,64 @@ window.PANEL = {
               "name": "英伟达",
               "code": "NVDA",
               "market": "美股",
-              "pos52": 0.2,
-              "drawdown": -47.4,
-              "m1": -25.5,
-              "m3": -42.4
+              "pos52": 1.9,
+              "drawdown": -46.6,
+              "m1": -26.5,
+              "m3": -39.5
             },
             {
               "name": "苹果",
               "code": "AAPL",
               "market": "美股",
-              "pos52": 84.8,
-              "drawdown": -4.8,
-              "m1": -2.0,
-              "m3": 2.8
+              "pos52": 82.4,
+              "drawdown": -5.5,
+              "m1": -4.7,
+              "m3": 1.7
             },
             {
               "name": "微软",
               "code": "MSFT",
               "market": "美股",
-              "pos52": 44.3,
-              "drawdown": -20.4,
-              "m1": -17.0,
-              "m3": -10.7
+              "pos52": 43.5,
+              "drawdown": -20.7,
+              "m1": -15.4,
+              "m3": -12.8
             },
             {
               "name": "谷歌",
               "code": "GOOGL",
               "market": "美股",
-              "pos52": 5.0,
-              "drawdown": -32.3,
-              "m1": -5.3,
-              "m3": -19.6
+              "pos52": 2.8,
+              "drawdown": -33.1,
+              "m1": -8.3,
+              "m3": -23.0
             },
             {
               "name": "亚马逊",
               "code": "AMZN",
               "market": "美股",
-              "pos52": 60.0,
-              "drawdown": -12.0,
-              "m1": -7.7,
-              "m3": -2.7
+              "pos52": 62.9,
+              "drawdown": -11.1,
+              "m1": -5.2,
+              "m3": -0.5
             },
             {
               "name": "Meta",
               "code": "META",
               "market": "美股",
-              "pos52": 49.3,
-              "drawdown": -16.5,
-              "m1": 1.2,
-              "m3": 0.3
+              "pos52": 64.3,
+              "drawdown": -11.6,
+              "m1": 9.3,
+              "m3": 3.3
             },
             {
               "name": "特斯拉",
               "code": "TSLA",
               "market": "美股",
-              "pos52": 25.9,
-              "drawdown": -29.0,
-              "m1": -8.4,
-              "m3": -4.8
+              "pos52": 26.5,
+              "drawdown": -28.7,
+              "m1": -10.7,
+              "m3": -2.7
             }
           ]
         }
@@ -159,28 +159,28 @@ window.PANEL = {
               "name": "英伟达",
               "code": "NVDA",
               "market": "美股",
-              "pos52": 0.2,
-              "drawdown": -47.4,
-              "m1": -25.5,
-              "m3": -42.4
+              "pos52": 1.9,
+              "drawdown": -46.6,
+              "m1": -26.5,
+              "m3": -39.5
             },
             {
               "name": "AMD",
               "code": "AMD",
               "market": "美股",
-              "pos52": 47.2,
-              "drawdown": -37.3,
-              "m1": -20.9,
-              "m3": -21.1
+              "pos52": 50.0,
+              "drawdown": -35.3,
+              "m1": -24.0,
+              "m3": -14.8
             },
             {
               "name": "博通",
               "code": "AVGO",
               "market": "美股",
-              "pos52": 16.5,
-              "drawdown": -32.8,
-              "m1": -2.8,
-              "m3": -10.7
+              "pos52": 31.5,
+              "drawdown": -26.9,
+              "m1": 1.6,
+              "m3": 1.9
             }
           ]
         },
@@ -191,19 +191,19 @@ window.PANEL = {
               "name": "台积电",
               "code": "TSM",
               "market": "美股",
-              "pos52": 23.9,
-              "drawdown": -33.0,
-              "m1": -18.0,
-              "m3": -24.7
+              "pos52": 27.1,
+              "drawdown": -31.7,
+              "m1": -19.7,
+              "m3": -20.4
             },
             {
               "name": "英特尔",
               "code": "INTC",
               "market": "美股",
-              "pos52": 16.4,
-              "drawdown": -62.2,
-              "m1": -8.3,
-              "m3": -48.2
+              "pos52": 17.7,
+              "drawdown": -61.2,
+              "m1": -12.6,
+              "m3": -43.8
             }
           ]
         }
@@ -229,10 +229,10 @@ window.PANEL = {
               "name": "美光科技",
               "code": "MU",
               "market": "美股",
-              "pos52": 49.0,
-              "drawdown": -41.5,
-              "m1": -2.1,
-              "m3": -27.2
+              "pos52": 53.8,
+              "drawdown": -37.6,
+              "m1": -6.7,
+              "m3": -18.1
             },
             {
               "name": "三星电子",
@@ -257,10 +257,10 @@ window.PANEL = {
               "code": "DRAM",
               "market": "美股",
               "star": true,
-              "pos52": 22.4,
-              "drawdown": -50.9,
-              "m1": -2.5,
-              "m3": -33.0
+              "pos52": 23.8,
+              "drawdown": -50.0,
+              "m1": -10.0,
+              "m3": -26.4
             }
           ]
         },
@@ -280,10 +280,10 @@ window.PANEL = {
               "name": "铠侠 ADR",
               "code": "KXIAY",
               "market": "美股",
-              "pos52": 16.8,
-              "drawdown": -76.5,
-              "m1": 0.9,
-              "m3": -53.4
+              "pos52": 17.3,
+              "drawdown": -76.0,
+              "m1": -10.7,
+              "m3": -48.8
             },
             {
               "name": "闪迪",
@@ -291,8 +291,8 @@ window.PANEL = {
               "market": "美股",
               "pos52": 22.6,
               "drawdown": -70.7,
-              "m1": -20.5,
-              "m3": -58.2
+              "m1": -30.0,
+              "m3": -55.9
             }
           ]
         },
@@ -303,19 +303,19 @@ window.PANEL = {
               "name": "希捷科技",
               "code": "STX",
               "market": "美股",
-              "pos52": 28.1,
-              "drawdown": -53.8,
-              "m1": 0.6,
-              "m3": -39.2
+              "pos52": 28.7,
+              "drawdown": -53.4,
+              "m1": -7.6,
+              "m3": -36.7
             },
             {
               "name": "西部数据",
               "code": "WDC",
               "market": "美股",
-              "pos52": 22.6,
-              "drawdown": -60.2,
-              "m1": 2.7,
-              "m3": -33.6
+              "pos52": 23.8,
+              "drawdown": -59.2,
+              "m1": -3.0,
+              "m3": -28.8
             }
           ]
         },
@@ -346,37 +346,37 @@ window.PANEL = {
               "name": "Coherent",
               "code": "COHR",
               "market": "美股",
-              "pos52": 27.0,
-              "drawdown": -44.0,
-              "m1": 11.4,
-              "m3": -21.7
+              "pos52": 33.5,
+              "drawdown": -40.1,
+              "m1": 9.1,
+              "m3": -4.0
             },
             {
               "name": "Lumentum",
               "code": "LITE",
               "market": "美股",
-              "pos52": 28.9,
-              "drawdown": -51.2,
-              "m1": -5.6,
-              "m3": -40.4
+              "pos52": 31.6,
+              "drawdown": -49.3,
+              "m1": -11.3,
+              "m3": -31.2
             },
             {
               "name": "Fabrinet",
               "code": "FN",
               "market": "美股",
-              "pos52": 8.8,
-              "drawdown": -56.4,
-              "m1": -6.5,
-              "m3": -21.4
+              "pos52": 10.4,
+              "drawdown": -55.4,
+              "m1": -9.8,
+              "m3": -13.0
             },
             {
               "name": "Ciena",
               "code": "CIEN",
               "market": "美股",
-              "pos52": 7.0,
-              "drawdown": -62.7,
-              "m1": -14.2,
-              "m3": -33.2
+              "pos52": 9.2,
+              "drawdown": -61.2,
+              "m1": -17.9,
+              "m3": -24.0
             }
           ]
         },
@@ -425,37 +425,37 @@ window.PANEL = {
               "name": "微软",
               "code": "MSFT",
               "market": "美股",
-              "pos52": 44.3,
-              "drawdown": -20.4,
-              "m1": -17.0,
-              "m3": -10.7
+              "pos52": 43.5,
+              "drawdown": -20.7,
+              "m1": -15.4,
+              "m3": -12.8
             },
             {
               "name": "谷歌",
               "code": "GOOGL",
               "market": "美股",
-              "pos52": 5.0,
-              "drawdown": -32.3,
-              "m1": -5.3,
-              "m3": -19.6
+              "pos52": 2.8,
+              "drawdown": -33.1,
+              "m1": -8.3,
+              "m3": -23.0
             },
             {
               "name": "亚马逊",
               "code": "AMZN",
               "market": "美股",
-              "pos52": 60.0,
-              "drawdown": -12.0,
-              "m1": -7.7,
-              "m3": -2.7
+              "pos52": 62.9,
+              "drawdown": -11.1,
+              "m1": -5.2,
+              "m3": -0.5
             },
             {
               "name": "甲骨文",
               "code": "ORCL",
               "market": "美股",
-              "pos52": 1.3,
-              "drawdown": -60.7,
-              "m1": -18.0,
-              "m3": -35.4
+              "pos52": 1.6,
+              "drawdown": -60.6,
+              "m1": -24.3,
+              "m3": -32.6
             }
           ]
         },
@@ -466,37 +466,37 @@ window.PANEL = {
               "name": "CoreWeave",
               "code": "CRWV",
               "market": "美股",
-              "pos52": 4.5,
-              "drawdown": -68.2,
-              "m1": -9.9,
-              "m3": -50.6
+              "pos52": 1.3,
+              "drawdown": -70.5,
+              "m1": -32.9,
+              "m3": -50.9
             },
             {
               "name": "Vertiv（供电散热）",
               "code": "VRT",
               "market": "美股",
-              "pos52": 9.2,
-              "drawdown": -54.6,
-              "m1": -12.2,
-              "m3": -33.6
+              "pos52": 10.0,
+              "drawdown": -54.2,
+              "m1": -16.5,
+              "m3": -27.4
             },
             {
               "name": "戴尔",
               "code": "DELL",
               "market": "美股",
-              "pos52": 46.0,
-              "drawdown": -43.8,
-              "m1": -1.3,
-              "m3": -41.7
+              "pos52": 39.9,
+              "drawdown": -48.8,
+              "m1": -19.5,
+              "m3": -43.6
             },
             {
               "name": "超微电脑",
               "code": "SMCI",
               "market": "美股",
-              "pos52": 6.2,
-              "drawdown": -55.4,
-              "m1": -19.5,
-              "m3": -44.2
+              "pos52": 3.5,
+              "drawdown": -57.0,
+              "m1": -29.1,
+              "m3": -41.3
             }
           ]
         }
