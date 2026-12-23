@@ -1,7 +1,7 @@
 // ===== 数据面板：由 scripts/fetch_data.py 自动生成，请勿手改 =====
 // 要改抓取哪些标的，编辑 scripts/tickers.json
 window.PANEL = {
-  "updated": "2026-12-22 02:56",
+  "updated": "2026-12-23 01:51",
   "note": "数据来自雅虎财经，每日自动更新，仅供学习参考",
   "sectors": [
     {
@@ -56,7 +56,7 @@ window.PANEL = {
               "name": "半导体 ETF",
               "code": "SMH",
               "market": "美股",
-              "pos52": 34.8,
+              "pos52": 34.7,
               "drawdown": -30.2,
               "m1": 4.4,
               "m3": -23.1
@@ -139,8 +139,8 @@ window.PANEL = {
               "name": "特斯拉",
               "code": "TSLA",
               "market": "美股",
-              "pos52": 49.0,
-              "drawdown": -19.9,
+              "pos52": 49.8,
+              "drawdown": -19.4,
               "m1": 4.6,
               "m3": 3.3
             }
@@ -191,7 +191,7 @@ window.PANEL = {
               "name": "台积电",
               "code": "TSM",
               "market": "美股",
-              "pos52": 35.0,
+              "pos52": 33.8,
               "drawdown": -26.1,
               "m1": 2.0,
               "m3": -20.5
@@ -220,10 +220,10 @@ window.PANEL = {
               "name": "SK海力士",
               "code": "000660.KS",
               "market": "韩国",
-              "pos52": 27.2,
-              "drawdown": -58.3,
-              "m1": 12.1,
-              "m3": -34.5
+              "pos52": 27.0,
+              "drawdown": -58.4,
+              "m1": 4.8,
+              "m3": -35.1
             },
             {
               "name": "美光科技",
@@ -238,19 +238,19 @@ window.PANEL = {
               "name": "三星电子",
               "code": "005930",
               "market": "韩国",
-              "pos52": 29.4,
-              "drawdown": -49.2,
-              "m1": 1.9,
-              "m3": -29.5
+              "pos52": 30.0,
+              "drawdown": -48.7,
+              "m1": -3.6,
+              "m3": -32.2
             },
             {
               "name": "南方两倍做多海力士",
               "code": "07709",
               "market": "港股",
-              "pos52": 6.5,
-              "drawdown": -92.5,
-              "m1": 9.0,
-              "m3": -68.3
+              "pos52": 6.4,
+              "drawdown": -92.7,
+              "m1": 6.9,
+              "m3": -68.9
             },
             {
               "name": "Roundhill Memory ETF",
@@ -271,16 +271,16 @@ window.PANEL = {
               "name": "铠侠",
               "code": "285A",
               "market": "日股",
-              "pos52": 18.6,
-              "drawdown": -73.9,
-              "m1": 29.0,
-              "m3": -44.2
+              "pos52": 18.4,
+              "drawdown": -74.2,
+              "m1": 16.3,
+              "m3": -43.7
             },
             {
               "name": "铠侠 ADR",
               "code": "KXIAY",
               "market": "美股",
-              "pos52": 16.7,
+              "pos52": 16.6,
               "drawdown": -75.7,
               "m1": 18.0,
               "m3": -56.8
@@ -326,10 +326,10 @@ window.PANEL = {
               "name": "江波龙",
               "code": "301308",
               "market": "A股",
-              "pos52": 2.1,
-              "drawdown": -73.5,
-              "m1": -1.9,
-              "m3": -43.4
+              "pos52": 0.8,
+              "drawdown": -74.4,
+              "m1": -4.1,
+              "m3": -44.8
             }
           ]
         }
@@ -387,28 +387,28 @@ window.PANEL = {
               "name": "中际旭创",
               "code": "300308",
               "market": "A股",
-              "pos52": 4.4,
-              "drawdown": -68.4,
-              "m1": 4.6,
-              "m3": -51.9
+              "pos52": 0.3,
+              "drawdown": -71.3,
+              "m1": -5.0,
+              "m3": -55.7
             },
             {
               "name": "新易盛",
               "code": "300502",
               "market": "A股",
-              "pos52": 6.9,
-              "drawdown": -68.9,
-              "m1": 4.5,
-              "m3": -55.3
+              "pos52": 2.9,
+              "drawdown": -71.9,
+              "m1": -4.8,
+              "m3": -59.6
             },
             {
               "name": "天孚通信",
               "code": "300394",
               "market": "A股",
-              "pos52": 19.0,
-              "drawdown": -57.6,
-              "m1": 29.0,
-              "m3": -44.1
+              "pos52": 13.0,
+              "drawdown": -61.9,
+              "m1": 10.9,
+              "m3": -51.4
             }
           ]
         }
